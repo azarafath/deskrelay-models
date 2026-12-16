@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "released_at": "2026-12-16",
-  "download_url": "https://github.com/azarafath/deskrelay-models/releases/download/model-v3.1.0/deskrelay-model-v3.1.0.zip",
-  "sha256": "c743f99f64147072b8fee8b6365bdd699aad8e9041875a022ca60a05ec7853d6",
-  "size_mb": 237.96,
-  "notes": "Update dataset s.d. Nov 2026 (663.748 tiket, 78 kelas SF termasuk 95. CLMS; SF 97.41%, SG 83.93%, CT 89.48%, ST 84.62%)"
+  "download_url": "https://github.com/azarafath/deskrelay-models/releases/download/model-v3.1.1/deskrelay-model-v3.1.1.zip",
+  "sha256": "03acefe698a44622744762815bf18165dba8e5c8cd6280a39d6acbc879acd9a3",
+  "size_mb": 220.76,
+  "notes": "Enhanced SF model (v3.1.1): pemecahan token underscore, bobot subjek 3.5x, class-balancing minoritas (CLMS 99%+ confidence)"
 }
