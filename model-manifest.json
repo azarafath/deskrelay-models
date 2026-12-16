@@ -1,7 +1,8 @@
 {
-  "version": "3.0.0",
-  "released_at": "2026-11-21",
-  "download_url": "https://github.com/azarafath/deskrelay-models/releases/download/model-v3.0.0/deskrelay-model-v3.0.0.zip",
-  "sha256": "624d799f77ce8c8a848747eff43f5ef5938d7cd81ac5aeb337d62fe2928b772f",
-  "notes": "Baseline ML model (catalog-v2)"
+  "version": "3.1.0",
+  "released_at": "2026-12-16",
+  "download_url": "https://github.com/azarafath/deskrelay-models/releases/download/model-v3.1.0/deskrelay-model-v3.1.0.zip",
+  "sha256": "c743f99f64147072b8fee8b6365bdd699aad8e9041875a022ca60a05ec7853d6",
+  "size_mb": 237.96,
+  "notes": "Update dataset s.d. Nov 2026 (663.748 tiket, 78 kelas SF termasuk 95. CLMS; SF 97.41%, SG 83.93%, CT 89.48%, ST 84.62%)"
 }
